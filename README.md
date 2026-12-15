@@ -1,6 +1,6 @@
-# TheHighWRLD 2.0
+# TheHighWRLD Dashboard (2.0)
 
-The desktop app for [TheHighWRLD Dashboard](https://thehighwrlddashboard.pages.dev/), rewritten in Rust with Tauri 2.
+The Windows desktop app for [TheHighWRLD Dashboard](https://thehighwrlddashboard.pages.dev/), rewritten in Rust with Tauri 2. The window title and tray name are "TheHighWRLD Dashboard"; the downloaded installer is `TheHighWRLD.Dashboard-Setup.exe`.
 
 The EXE is a native Windows shell that opens the **exact live site** in WebView2. It does not replace or fork the website: accounts, the D1 database, Cloudflare Workers and all APIs stay where they are. The React/TypeScript frontend in `src/` is the offline fallback and the base for future native-only surfaces.
 
